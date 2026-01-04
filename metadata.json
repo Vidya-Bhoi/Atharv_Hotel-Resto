@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Atharv Hotel - The Fish Specialist",
+  "description": "A premium seafood specialty restaurant located in Asu, Phaltan. Featuring authentic fish dishes, a virtual assistant, and a visual gallery of our finest culinary creations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
